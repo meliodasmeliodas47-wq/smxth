@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ayuda para Zonas Afectadas por El Niño</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+  <nav class="topbar">
+    <div class="container topbar-inner">
+      <a href="#" class="brand">Sullana Alerta</a>
+      <div class="nav-links">
+        <a href="#sobre">Sobre</a>
+        <a href="#zonas">Zonas</a>
+        <a href="#alerta">Alerta</a>
+        <a href="#como-ayudar">Ayuda</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-content">
+      <p class="eyebrow">Proyecto comunitario</p>
+      <h1>Apoya a las zonas afectadas por El Niño en Sullana</h1>
+      <p>Guía de prevención, consejos de emergencia y un sistema simple para reportar inundaciones. Tu reporte puede ayudar a toda la comunidad.</p>
+      <div class="hero-actions">
+        <a href="#alerta" class="btn">Reportar Inundación</a>
+        <a href="#recursos" class="btn btn-secondary">Ver Consejos</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="../assets/fenomeno-nino.svg" alt="Ilustración de zona afectada por El Niño" />
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="sobre">
+      <h2>¿Qué es El Niño?</h2>
+      <p>El fenómeno de El Niño genera lluvias intensas y rápidas en la región norte del Perú, provocando desbordes, aniegos e inundaciones. Aquí encontrarás recursos prácticos para proteger a tu familia y tu barrio.</p>
+    </section>
+
+    <section class="section accent" id="zonas">
+      <h2>Zonas Afectadas</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Sullana Centro</h3>
+          <p>Zonas bajas del distrito registran aniegos después de lluvias fuertes. Se recomienda evacuar a terrenos altos.</p>
+        </article>
+        <article class="card">
+          <h3>Bellavista</h3>
+          <p>El desborde de canales puede afectar viviendas cercanas. Preparar bolsas con documentos y medicinas.</p>
+        </article>
+        <article class="card">
+          <h3>La Reforma</h3>
+          <p>Riesgo de inundación en calles principales. Coordinar con comités de Defensa Civil y brigadas locales.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="alerta">
+      <h2>Alerta de Inundaciones</h2>
+      <p>Si detectas un caso de inundación en tu sector de Sullana, por favor completa el reporte para que las autoridades y vecinos estén informados.</p>
+
+      <form id="reporteForm" class="report-form">
+        <label for="nombre">Nombre del barrio o sector</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Ej. Los Rosales" required />
+
+        <label for="tipo">Tipo de incidencia</label>
+        <select id="tipo" name="tipo" required>
+          <option value="">Selecciona una opción</option>
+          <option value="inundacion">Inundación</option>
+          <option value="desborde">Desborde de canal o río</option>
+          <option value="aniego">Aniego en vía pública</option>
+        </select>
+
+        <label for="descripcion">Descripción</label>
+        <textarea id="descripcion" name="descripcion" rows="4" placeholder="Describe el lugar y la situación" required></textarea>
+
+        <button type="submit" class="btn">Enviar Reporte</button>
+      </form>
+
+      <div id="mensajeReporte" class="message"></div>
+
+      <div class="report-list">
+        <h3>Reportes recientes</h3>
+        <ul id="listaReportes">
+          <li>No hay reportes aún. Sé el primero en informar.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="recursos">
+      <h2>Recursos y consejos</h2>
+      <ul>
+        <li>Identifica rutas de evacuación y refugios seguros.</li>
+        <li>Prepara un kit de emergencia con agua, alimentos no perecibles y medicamentos.</li>
+        <li>Mantente informado a través de radios locales y redes oficiales.</li>
+      </ul>
+    </section>
+
+    <section class="section accent" id="como-ayudar">
+      <h2>Cómo puedes ayudar</h2>
+      <div class="help-cards">
+        <article class="card">
+          <h3>Compartir información</h3>
+          <p>Difunde este sitio entre tus vecinos y grupos locales para que más personas conozcan cómo reportar inundaciones rápidamente.</p>
+        </article>
+        <article class="card">
+          <h3>Preparar kits</h3>
+          <p>Organiza kits de emergencia para la familia y coordina con tu comité vecinal para distribuirlos en zonas vulnerables.</p>
+        </article>
+        <article class="card">
+          <h3>Apoyar a los demás</h3>
+          <p>Revisa a tus vecinos mayores o con movilidad reducida y ayúdales a estar preparados para evacuaciones si es necesario.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="contactos">
+      <h2>Contactos de emergencia</h2>
+      <div class="contact-grid">
+        <div>
+          <strong>Defensa Civil Sullana</strong>
+          <p>Tel: 904 123 456</p>
+        </div>
+        <div>
+          <strong>Serenazgo</strong>
+          <p>Tel: 904 987 654</p>
+        </div>
+        <div>
+          <strong>Bomberos</strong>
+          <p>Tel: 116</p>
+        </div>
+      </div>
+    </section>
+  </main
+
+  <footer class="footer">
+         
+  </footer>
+
+  <script src="../js/scripts.js"></script>
+</body>
+</html>
